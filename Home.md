@@ -1,5 +1,7 @@
-Welcome to the playground wiki!
+This is an example wiki showing templates for collective notes on IVS stations, correlators, and analysis centers.
 
-This is just a test page, to play around with what GitHub Wikis can do.
+Links below:
 
-There's also [this page here](Page-Two)
+- [stations](stations)
+- [correlators](correlators)
+- [analysis-centers](analysis-centers)
